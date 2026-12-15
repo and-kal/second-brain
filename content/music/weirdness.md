@@ -1,5 +1,5 @@
 ---
-title: "Where's the weirdness around here these days?"
+title: "Where's the weirdness?"
 date: "2025-08-17"
 draft: false
 tags:
