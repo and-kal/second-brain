@@ -98,6 +98,13 @@ Finally, to toggle a bit, we would use bitwise XOR. Say, we want to flip bit 5 a
 
 Multiplying by 2^6 is equivalent to shifting a binary number 6 bits to the left: `x*64 = x << 6`. Similarly, you can use left-shifting for division: `x/32 = x >> 5`.
 
+## Division by 8
+
+Division by 8 can be done by right-shifting an integer by three: `>>3`:
+
+80 = 1010000
+80 / 3 = 0001010
+
 # sources
 
 - [learncpp.com](https://www.learncpp.com/cpp-tutorial/bit-manipulation-with-bitwise-operators-and-bit-masks/)

@@ -48,13 +48,12 @@ Developing your own design and style system for a website can take a very long t
 
 ## Colours, shapes, etc.
 
-- [Adobe Color Wheel](https://color.adobe.com/create/color-wheel/) - really helpful in creating custom colour pallets
 - [Colorhunt](https://colorhunt.co/)
 - [CSS Hover Effects](https://ianlunn.github.io/Hover/) - collection of CSS hover effects
 - [CSS Separator Generator](https://wweb.dev/resources/css-separator-generator/)
 - [Fancy Border Radius](https://9elements.github.io/fancy-border-radius/) - easily create intricate shapes for your buttons, boxes etc.
 - [Gradient Generator by Josh W Comeau](https://www.joshwcomeau.com/gradient-generator/)
-- [Paletton](http://paletton.com/) - a similar tool to Adobe Color Wheel
+- [Paletton](http://paletton.com/) - a similar tool to Adobe Color Wheel; helpful in creating custom colour pallets
 - [randoma11y](https://randoma11y.com/) - generates a set of duotone colours with focus on readability/accessibility
 - [Solarized](https://ethanschoonover.com/solarized/)
 - [uiGradients](https://uigradients.com/)
@@ -99,6 +98,7 @@ I haven't tried any of those and so I can't vouch for them, but they might be wo
 - [neocities](https://neocities.org)
 - [repl.it](https://replit.com/) - online REPL / IDE
 - [sdfeu.org](https://sdfeu.org/w/tutorials:building_a_website) - you can host a website on the SDF Public Access Unix System, if you are a validated user (it will cost 5 Euros as a token of trust and it's really for a good cause)
+- [superglue.it](https://superglue.it/)
 - [tildepages.org](https://tildepages.org/) - you can host static pages on their [Pubnix](https://projectsegfau.lt/pubnix/faq) systems
 
 ## Content management systems
