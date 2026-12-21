@@ -32,3 +32,7 @@ There's [an initiative now in the llllllll forum](https://llllllll.co/t/axoloti-
 You can actually use the newer Ksoloti patcher for Axoloti Core devices, too, if you set the `firmware mode` in settings to _legacy_. However, I haven't tested it yet, because I had some trouble switching from the [2.0.0 firmware](https://github.com/axoloti/axoloti/releases/tag/2.0.0) (which was a pre-alpha release), to the firmware required by the Ksoloti patcher.
 
 Furthermore, someone backed up the [community forum on Github Pages](https://sebiik.github.io/community.axoloti.com.backup). However, the links in there aren't working all. I think it's just the paths not resolving correctly, but [the files are there in the repo](https://github.com/sebiik/community.axoloti.com.backup/tree/master/uploads/default/original) and you can look for them manually, if you want to download a certain file.
+
+## Tipps
+
+Some objects may not have inlets for all the parameters you want to tweak with the knobs or whatever. But you can add them manually. Here's [some](https://ksoloti.discourse.group/t/objects-modulation-control-inlets-or-alternatives/305/6) [guides](https://sebiik.github.io/community.axoloti.com.backup/t/hacking-objects-101-adding-modulation-inlets/2969.html) on how to do that.
